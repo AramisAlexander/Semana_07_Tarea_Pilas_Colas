@@ -1,0 +1,6 @@
+C:\Users\ALEXANDER\Desktop\Semana_07_Tarea_Pilas_Colas\MiBibliotecaColaBanco\bin\Debug\MiBibliotecaColaBanco.dll
+C:\Users\ALEXANDER\Desktop\Semana_07_Tarea_Pilas_Colas\MiBibliotecaColaBanco\bin\Debug\MiBibliotecaColaBanco.pdb
+C:\Users\ALEXANDER\Desktop\Semana_07_Tarea_Pilas_Colas\MiBibliotecaColaBanco\obj\Debug\MiBibliotecaColaBanco.csproj.AssemblyReference.cache
+C:\Users\ALEXANDER\Desktop\Semana_07_Tarea_Pilas_Colas\MiBibliotecaColaBanco\obj\Debug\MiBibliotecaColaBanco.csproj.CoreCompileInputs.cache
+C:\Users\ALEXANDER\Desktop\Semana_07_Tarea_Pilas_Colas\MiBibliotecaColaBanco\obj\Debug\MiBibliotecaColaBanco.dll
+C:\Users\ALEXANDER\Desktop\Semana_07_Tarea_Pilas_Colas\MiBibliotecaColaBanco\obj\Debug\MiBibliotecaColaBanco.pdb

@@ -50,9 +50,9 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\MiBiblioteca\MiBiblioteca.csproj">
-      <Project>{bc79d4c0-59ad-459a-a6e7-3919f37a074c}</Project>
-      <Name>MiBiblioteca</Name>
+    <ProjectReference Include="..\MiBibliotecaColaBanco\MiBibliotecaColaBanco.csproj">
+      <Project>{6761807e-76be-4bf9-897d-99d42cc416df}</Project>
+      <Name>MiBibliotecaColaBanco</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

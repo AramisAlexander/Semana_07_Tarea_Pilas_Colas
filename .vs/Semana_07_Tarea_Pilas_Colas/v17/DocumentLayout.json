@@ -7,20 +7,16 @@
       "RelativeMoniker": "D:0:0:{34CBA900-F9B8-4B29-89E3-9A64B275E956}|Ejecucion\\Ejecucion.csproj|solutionrelative:ejecucion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\mibiblioteca\\listasimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|solutionrelative:mibiblioteca\\listasimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6761807E-76BE-4BF9-897D-99D42CC416DF}|MiBibliotecaColaBanco\\MiBibliotecaColaBanco.csproj|C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\mibibliotecacolabanco\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6761807E-76BE-4BF9-897D-99D42CC416DF}|MiBibliotecaColaBanco\\MiBibliotecaColaBanco.csproj|solutionrelative:mibibliotecacolabanco\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\mibiblioteca\\pila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|solutionrelative:mibiblioteca\\pila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6761807E-76BE-4BF9-897D-99D42CC416DF}|MiBibliotecaColaBanco\\MiBibliotecaColaBanco.csproj|C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\mibibliotecacolabanco\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6761807E-76BE-4BF9-897D-99D42CC416DF}|MiBibliotecaColaBanco\\MiBibliotecaColaBanco.csproj|solutionrelative:mibibliotecacolabanco\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\mibiblioteca\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|solutionrelative:mibiblioteca\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\mibiblioteca\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC79D4C0-59AD-459A-A6E7-3919F37A074C}|MiBiblioteca\\MiBiblioteca.csproj|solutionrelative:mibiblioteca\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6761807E-76BE-4BF9-897D-99D42CC416DF}|MiBibliotecaColaBanco\\MiBibliotecaColaBanco.csproj|C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\mibibliotecacolabanco\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6761807E-76BE-4BF9-897D-99D42CC416DF}|MiBibliotecaColaBanco\\MiBibliotecaColaBanco.csproj|solutionrelative:mibibliotecacolabanco\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -39,53 +35,38 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ListaSimple.cs",
-              "DocumentMoniker": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\ListaSimple.cs",
-              "RelativeDocumentMoniker": "MiBiblioteca\\ListaSimple.cs",
-              "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\ListaSimple.cs",
-              "RelativeToolTip": "MiBiblioteca\\ListaSimple.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBQAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:56:59.285Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "Cola.cs",
-              "DocumentMoniker": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\Cola.cs",
-              "RelativeDocumentMoniker": "MiBiblioteca\\Cola.cs",
-              "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\Cola.cs",
-              "RelativeToolTip": "MiBiblioteca\\Cola.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwCoAAAAIAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBibliotecaColaBanco\\Cola.cs",
+              "RelativeDocumentMoniker": "MiBibliotecaColaBanco\\Cola.cs",
+              "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBibliotecaColaBanco\\Cola.cs",
+              "RelativeToolTip": "MiBibliotecaColaBanco\\Cola.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwGsAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:42:42.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T02:13:38.055Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Pila.cs",
-              "DocumentMoniker": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\Pila.cs",
-              "RelativeDocumentMoniker": "MiBiblioteca\\Pila.cs",
-              "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\Pila.cs",
-              "RelativeToolTip": "MiBiblioteca\\Pila.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBibliotecaColaBanco\\Cliente.cs",
+              "RelativeDocumentMoniker": "MiBibliotecaColaBanco\\Cliente.cs",
+              "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBibliotecaColaBanco\\Cliente.cs",
+              "RelativeToolTip": "MiBibliotecaColaBanco\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:36:39.201Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T02:11:21.575Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Nodo.cs",
-              "DocumentMoniker": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\Nodo.cs",
-              "RelativeDocumentMoniker": "MiBiblioteca\\Nodo.cs",
-              "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBiblioteca\\Nodo.cs",
-              "RelativeToolTip": "MiBiblioteca\\Nodo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBibliotecaColaBanco\\Nodo.cs",
+              "RelativeDocumentMoniker": "MiBibliotecaColaBanco\\Nodo.cs",
+              "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\MiBibliotecaColaBanco\\Nodo.cs",
+              "RelativeToolTip": "MiBibliotecaColaBanco\\Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:35:54.786Z"
+              "WhenOpened": "2025-10-05T02:10:30.677Z"
             },
             {
               "$type": "Document",
@@ -95,7 +76,7 @@
               "RelativeDocumentMoniker": "Ejecucion\\Program.cs",
               "ToolTip": "C:\\Users\\ALEXANDER\\Desktop\\Semana_07_Tarea_Pilas_Colas\\Ejecucion\\Program.cs",
               "RelativeToolTip": "Ejecucion\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAgwCQAAABAAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCQAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-04T23:34:43.652Z",
               "EditorCaption": ""
